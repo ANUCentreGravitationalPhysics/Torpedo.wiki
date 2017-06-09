@@ -10,6 +10,8 @@ The idea is to use a MultiSAS, further modelling and control simulation is on go
 
 There are two beams perpendicular with each other.
 
+![Torpedo-v2](/Users/slagmolen/Dropbox/TopCloud/ANU-Mechanical/anuTOBA/doublebar-v2.png)
+
 # Optical Sensing
 
 There are four linear cavities between the four ends of the two beams.
